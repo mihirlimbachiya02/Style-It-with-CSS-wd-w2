@@ -7,7 +7,7 @@ A responsive personal portfolio page built with plain HTML and CSS, made for the
 
 | Desktop (1280px) | Phone (375x667) | Phone (360x740) |
 |---|---|---|
-| ![Desktop view](screenshots/desktop.png) | ![375px phone view](screenshots/mobile -375.png) | ![360px phone view](screenshots/mobile-360.png) |
+| ![Desktop view](screenshots/desktop.png) | ![375px phone view](screenshots/mobile-375.png) | ![360px phone view](screenshots/mobile-360.png) |
 
 ## Sections
 
