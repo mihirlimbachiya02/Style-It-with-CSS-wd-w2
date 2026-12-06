@@ -57,7 +57,3 @@ Optional: use the **Live Server** extension in VS Code to reload the page automa
 
 - The contact form has no back end, so submitting it does nothing.
 - Project banners are simple placeholder graphics, not real screenshots.
-
-## Author
-
-Mihirr, [github.com/mihirlimbachiya02](https://github.com/mihirlimbachiya02)
